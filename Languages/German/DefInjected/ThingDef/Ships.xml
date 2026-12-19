@@ -49,4 +49,8 @@ Ladekapazität: 2500 kg</OHUKestrel.description>
   <OHUKestrel_Incoming.label>OHU Kestrel im Anflug</OHUKestrel_Incoming.label>
   <!-- EN: OHU Kestrel leaving -->
   <OHUKestrel_Leaving.label>OHU Kestrel verlässt</OHUKestrel_Leaving.label>
+  <!-- EN: {0} is ready to launch again. -->
+  <OHUAlbatros.comps.CompLaunchable.cooldownEndedMessage>{0} ist bereit, wieder zu starten.</OHUAlbatros.comps.CompLaunchable.cooldownEndedMessage>
+  <OHUDropship.comps.CompLaunchable.cooldownEndedMessage>{0} ist bereit, wieder zu starten.</OHUDropship.comps.CompLaunchable.cooldownEndedMessage>
+  <OHUKestrel.comps.CompLaunchable.cooldownEndedMessage>{0} ist bereit, wieder zu starten.</OHUKestrel.comps.CompLaunchable.cooldownEndedMessage>
 </LanguageData>

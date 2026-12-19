@@ -10,6 +10,8 @@ Speed: 2 tile/hr
 Fuel capacity: 500L
 Fuel efficiency: 1 fuel/tile
 Cargo capacity: 300kg</OHUAlbatros.description>
+  <!-- EN: {0} is ready to launch again. -->
+  <OHUAlbatros.comps.CompLaunchable.cooldownEndedMessage>{0} is ready to launch again.</OHUAlbatros.comps.CompLaunchable.cooldownEndedMessage>
   <!-- EN: OHU Albatros active -->
   <OHUAlbatros_Active.label>OHU Albatros active</OHUAlbatros_Active.label>
   <!-- EN: OHU Albatros incoming -->
@@ -26,6 +28,8 @@ Speed: 15 tile/hr
 Fuel capacity: 4000L
 Fuel efficiency: 1 fuel/tile
 Cargo capacity: 8000kg</OHUDropship.description>
+  <!-- EN: {0} is ready to launch again. -->
+  <OHUDropship.comps.CompLaunchable.cooldownEndedMessage>{0} is ready to launch again.</OHUDropship.comps.CompLaunchable.cooldownEndedMessage>
   <!-- EN: OHU Dropship active -->
   <OHUDropship_Active.label>OHU Dropship active</OHUDropship_Active.label>
   <!-- EN: OHU Dropship incoming -->
@@ -42,6 +46,8 @@ Speed: 30 tile/hr
 Fuel capacity: 2000L
 Fuel efficiency: 7 fuel/tile
 Cargo capacity: 2500kg</OHUKestrel.description>
+  <!-- EN: {0} is ready to launch again. -->
+  <OHUKestrel.comps.CompLaunchable.cooldownEndedMessage>{0} is ready to launch again.</OHUKestrel.comps.CompLaunchable.cooldownEndedMessage>
   <!-- EN: OHU Kestrel active -->
   <OHUKestrel_Active.label>OHU Kestrel active</OHUKestrel_Active.label>
   <!-- EN: OHU Kestrel incoming -->
